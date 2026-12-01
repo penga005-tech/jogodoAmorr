@@ -1,0 +1,1 @@
+start "" "%~dp0ServerHelper.bat" +InternetServer/davizera
